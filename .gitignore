@@ -1,0 +1,19 @@
+# OS / éditeurs
+.DS_Store
+.vscode/
+.idea/
+Thumbs.db
+
+# Python / Notebooks
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+
+# Données temporaires
+data/raw/
+exports/*.tmp
+
+# Power BI autosave
+~$*.pbix
